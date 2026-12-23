@@ -7,9 +7,9 @@ jobs:
       - name: Check out repository code
         uses: actions/checkout@v6
       - name: Run the sctipt
-        uses: GovstackWorkingGroup/itb-integration@b19ea6d4791c4fa3e4d6f41fedc0468a00019542
+        uses: GovstackWorkingGroup/itb-integration@v2
         with:
-          src-path: ./src/
+          src-path: ./
           itb-url: https://testbed-staging.govstack.global/api/rest
           itb-org-key: ${{ secrets.ITB_STAGING_ORG_KEY }}
           itb-group-key: ${{ secrets.ITB_STAGING_GROUP_KEY }}
